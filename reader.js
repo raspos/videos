@@ -166,7 +166,7 @@
  }
  for(const ev of ['wheel','touchmove'])script.addEventListener(ev,()=>manualUntil=Date.now()+4000,{passive:true});
  function show(item){
-   selected=item;generation++;pending=null;
+   selected=item;generation++;pending=null;video.dataset.episode=item.contentId;
    video.pause();video.controls=false;video.removeAttribute('src');video.replaceChildren();
    if(localTrack){
      localTrack.mode='hidden';
