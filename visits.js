@@ -13,7 +13,7 @@
       navigator.webdriver || navigator.globalPrivacyControl ||
       [navigator.doNotTrack, window.doNotTrack].some(v => v === '1' || v === 'yes') ||
       /bot|crawl|spider|preview|headless|lighthouse|pagespeed|synthetic|monitor|facebookexternalhit|phantomjs|slurp|yeti/i.test(navigator.userAgent) ||
-      /(?:^|[?&])(?:databrew_debug|databrew_qa|qa|preview|debug|gtm_debug)(?:[=&]|$)/i.test(location.search) ||
+      /(?:^|[?&])(?:databrew_debug|databrew_qa|qa|preview|debug|gtm_debug|debug_mode|admin)(?:[=&]|$)/i.test(location.search) ||
       cookie('databrew_analytics_admin=1') || cookie('databrew_analytics_consent=denied') ||
       sessionStorage.getItem('databrew_analytics_debug') === '1';
   }
